@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pulse — Latest Technology & Product News</title>
+  <meta name="description" content="Pulse — curated product & tech news — official links." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 20V4h6.5a4.5 4.5 0 010 9H6z" fill="white" opacity="0.98"/></svg>
+      </div>
+      <div class="brand-text">
+        <h1>Pulse</h1>
+        <div class="tagline">Curated product & tech news — official links</div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="main">
+      <a class="nav-link" href="#/">Home</a>
+      <a class="nav-link" href="#/about">About</a>
+      <a class="nav-link" href="#/login" id="navLogin">Login</a>
+      <a class="nav-link" href="#/profile" id="navProfile" style="display:none">Profile</a>
+      <button id="themeToggle" class="nav-link" aria-pressed="false" title="Toggle theme">🌙</button>
+    </nav>
+  </header>
+
+  <main id="app" class="app-root" role="main"></main>
+
+  <footer class="site-footer">
+    <div>© <strong>Pulse</strong> — Designed with care • <span id="year"></span></div>
+    <div>Handpicked product stories • Lightweight & fast</div>
+  </footer>
+
+  <!-- modal -->
+  <div id="articleModal" class="modal" aria-hidden="true" role="dialog">
+    <div class="modal-card" role="document">
+      <button id="closeModal" class="btn btn-small" aria-label="Close">Close</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+    <script src="js/script.js" defer></script>
+    <script>
+document.getElementById('gpt5Video').addEventListener('click', function () {
+  this.muted = false;
+  this.play();
+});
+</script>
+
+  
+</body>
+</html>
+   
